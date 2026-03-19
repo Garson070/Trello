@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "login": "admin",
+      "password": "1234"
+    },
+    {
+      "id": "2",
+      "login": "gogo",
+      "password": "777"
+    },
+    {
+      "id": "195e",
+      "login": "Tito",
+      "password": "222"
+    },
+    {
+      "id": "b87a",
+      "login": "Pro",
+      "password": "111"
+    },
+    {
+      "id": "09a0",
+      "login": "Rio",
+      "password": "555"
+    }
+  ],
+  "boards": [
+    {
+      "id": "1",
+      "title": "Моя доска",
+      "cards": [
+        {
+          "text": "Стартовая карточка",
+          "color": ""
+        }
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
